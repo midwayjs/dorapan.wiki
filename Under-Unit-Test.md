@@ -2,7 +2,7 @@
 
 ```javascript
 require('dorapan/test').mock({
-  appName: 123,
-  appDir: 'nope'
+  appName: 'shimAppName',
+  appDir: '/shim/app/dir'
 });
 ```
