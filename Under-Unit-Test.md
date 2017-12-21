@@ -1,7 +1,7 @@
-## Before require 'dorapan/test' 
+## Before require('dorapan')
 
 ```javascript
-require('dorapan/test').setup({
+require('dorapan/test').mock({
   appName: 123,
   appDir: 'nope'
 });
